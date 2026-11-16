@@ -1,0 +1,11 @@
+# Entorno local (.venv): backend + RAG + MCP
+-r src/backend/requirements.txt
+psycopg[binary]
+google-genai
+pypdf
+python-dotenv
+mcp[cli]<2
+langgraph
+streamlit
+plotly
+pandas

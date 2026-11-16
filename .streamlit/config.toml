@@ -1,0 +1,15 @@
+# Copiar a  <raíz del proyecto>/.streamlit/config.toml  (junto a la carpeta src/)
+
+[theme]
+base = "dark"
+primaryColor = "#3FD0B0"
+backgroundColor = "#0F1626"
+secondaryBackgroundColor = "#161F33"
+textColor = "#E8ECF4"
+font = "sans serif"
+
+[server]
+runOnSave = true          # recarga sola al guardar cualquier .py (también charts.py y ui_kit.py)
+
+[client]
+toolbarMode = "minimal"

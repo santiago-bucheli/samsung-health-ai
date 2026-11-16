@@ -1,0 +1,29 @@
+# Entornos virtuales y dependencias
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Credenciales y secretos
+.env
+.env.local
+*.key
+*.pem
+credentials.json
+
+# Base de datos local y SQLite
+*.db
+*.sqlite
+*.sqlite3
+data/db/
+
+# Datos reales personales y extractos
+data/youtube_extract/
+data/knowledge_base/raw_subs/
+*samsunghealth_*
+*hojamaru10*
+*.zip
+*.csv
+*.json3
